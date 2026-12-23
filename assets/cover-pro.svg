@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#091521"/>
+    </linearGradient>
+    <radialGradient id="g1" cx="20%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="82%" cy="78%" r="50%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect width="1280" height="720" fill="url(#g1)"/>
+  <rect width="1280" height="720" fill="url(#g2)"/>
+
+  <!-- Subtle grid -->
+  <g stroke="rgba(148,163,184,0.08)" stroke-width="1">
+    <path d="M0 120 H1280 M0 240 H1280 M0 360 H1280 M0 480 H1280 M0 600 H1280"/>
+    <path d="M160 0 V720 M320 0 V720 M480 0 V720 M640 0 V720 M800 0 V720 M960 0 V720 M1120 0 V720"/>
+  </g>
+
+  <!-- Main Glass Frame -->
+  <rect x="64" y="64" width="1152" height="592" rx="28" fill="rgba(15,23,42,0.72)" stroke="rgba(148,163,184,0.22)" stroke-width="1.5"/>
+
+  <!-- Top Bar -->
+  <circle cx="114" cy="112" r="7" fill="#ef4444" opacity="0.85"/>
+  <circle cx="138" cy="112" r="7" fill="#f59e0b" opacity="0.85"/>
+  <circle cx="162" cy="112" r="7" fill="#10b981" opacity="0.85"/>
+  <rect x="200" y="99" width="210" height="26" rx="13" fill="rgba(99,102,241,0.16)" stroke="rgba(99,102,241,0.4)"/>
+  <text x="305" y="117" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#c7d2fe">AR / EN · BILINGUAL OS</text>
+
+  <rect x="1030" y="96" width="144" height="32" rx="16" fill="rgba(16,185,129,0.15)" stroke="rgba(16,185,129,0.45)"/>
+  <text x="1102" y="117" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#6ee7b7">$9 USDT · 1-TIME</text>
+
+  <!-- Left Title Block -->
+  <text x="108" y="248" font-family="system-ui, -apple-system, sans-serif" font-size="56" font-weight="800" fill="#f8fafc">Dev &amp; Freelance</text>
+  <text x="108" y="318" font-family="system-ui, -apple-system, sans-serif" font-size="56" font-weight="800" fill="url(#accent)">AI Operating System</text>
+  <text x="108" y="372" font-family="system-ui, -apple-system, sans-serif" font-size="22" fill="#94a3b8">Notion Blueprint · Obsidian Vault · n8n JSONs · 50 Prompts</text>
+  <text x="108" y="408" font-family="system-ui, 'Noto Sans Arabic', sans-serif" font-size="22" fill="#cbd5e1">نظام تشغيل المبرمجين والمستقلين بالذكاء الاصطناعي</text>
+
+  <!-- Feature Pills -->
+  <g font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">
+    <rect x="108" y="458" width="175" height="44" rx="12" fill="rgba(30,41,59,0.9)" stroke="rgba(148,163,184,0.25)"/>
+    <text x="195" y="486" text-anchor="middle" fill="#e2e8f0">5 Notion DBs</text>
+
+    <rect x="298" y="458" width="185" height="44" rx="12" fill="rgba(30,41,59,0.9)" stroke="rgba(148,163,184,0.25)"/>
+    <text x="390" y="486" text-anchor="middle" fill="#e2e8f0">Obsidian Canvas</text>
+
+    <rect x="108" y="518" width="175" height="44" rx="12" fill="rgba(30,41,59,0.9)" stroke="rgba(148,163,184,0.25)"/>
+    <text x="195" y="546" text-anchor="middle" fill="#e2e8f0">4 n8n Flows</text>
+
+    <rect x="298" y="518" width="215" height="44" rx="12" fill="rgba(16,185,129,0.16)" stroke="rgba(16,185,129,0.45)"/>
+    <text x="405" y="546" text-anchor="middle" fill="#a7f3d0">+1,000 Free Tools</text>
+  </g>
+
+  <!-- Right Floating Cards Mockup -->
+  <g transform="translate(760, 185)">
+    <rect x="0" y="0" width="390" height="175" rx="20" fill="rgba(30,41,59,0.88)" stroke="rgba(129,140,248,0.45)" stroke-width="1.5"/>
+    <text x="26" y="40" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#a5b4fc">PROJECTS &amp; CRM</text>
+    <rect x="26" y="58" width="210" height="14" rx="7" fill="rgba(226,232,240,0.25)"/>
+    <rect x="256" y="54" width="104" height="22" rx="11" fill="rgba(16,185,129,0.22)"/>
+    <text x="308" y="70" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#6ee7b7">ACTIVE</text>
+    <rect x="26" y="92" width="334" height="10" rx="5" fill="rgba(148,163,184,0.18)"/>
+    <rect x="26" y="92" width="252" height="10" rx="5" fill="url(#accent)"/>
+    <rect x="26" y="122" width="150" height="30" rx="9" fill="rgba(99,102,241,0.2)"/>
+    <text x="101" y="142" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#c7d2fe">50 AI Prompts</text>
+    <rect x="190" y="122" width="170" height="30" rx="9" fill="rgba(16,185,129,0.18)"/>
+    <text x="275" y="142" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#6ee7b7">USDT Ready</text>
+
+    <rect x="30" y="205" width="360" height="165" rx="20" fill="rgba(15,23,42,0.92)" stroke="rgba(16,185,129,0.45)" stroke-width="1.5"/>
+    <text x="56" y="245" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#6ee7b7">CRYPTO LEDGER (USDT)</text>
+    <text x="56" y="294" font-family="system-ui, sans-serif" font-size="36" font-weight="800" fill="#f8fafc">$0.00 Hosting</text>
+    <text x="56" y="330" font-family="system-ui, sans-serif" font-size="15" fill="#94a3b8">Cloudflare Pages · GitHub · SellAuth</text>
+  </g>
+</svg>
