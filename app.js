@@ -1,6 +1,6 @@
 // Replace these 3 URLs with your live links before publishing to Cloudflare Pages
 const CONFIG = {
-  CHECKOUT_PRO_URL: "#replace-with-sellauth-or-cryptpe-url",
+  CHECKOUT_PRO_URL: "https://freelance-ai-os.mysellauth.com/product/dev-freelance-ai-os-aren",
   FREE_LITE_URL: "https://github.com/blando-dz/dev-freelance-ai-os",
   OMNITOOLS_URL: "https://omnitools-free.ai.studio/"
 };
@@ -20,7 +20,7 @@ const I18N = {
     cta_pro: "Get Pro Bundle — $9 USDT",
     cta_lite: "Download Free Lite ($0)",
     trust_1: "✓ Instant digital delivery",
-    trust_2: "✓ USDT (BEP20 / Polygon / TRC20)",
+    trust_2: "✓ Crypto (LTC / BTC) · 0% platform fee",
     trust_3: "✓ Lifetime updates",
     inside_title: "Everything Inside the Pro Bundle",
     inside_sub: "Built for zero blank-page anxiety — import, duplicate, and start shipping in 5 minutes.",
@@ -53,7 +53,7 @@ const I18N = {
     p_4: "✓ 50 Tested Bilingual AI Prompts (AR + EN)",
     p_5: "✓ Crypto Income Ledger & Lifetime Updates",
     pro_btn: "Buy Now with USDT — $9",
-    pro_note: "Accepts USDT (BEP20 / Polygon / TRC20) · Instant file delivery",
+    pro_note: "Accepts Crypto (LTC / BTC) via SellAuth · Instant file delivery",
     faq_title: "Frequently Asked Questions",
     q1: "How do I pay with Crypto (USDT)?",
     a1: "Click \"Buy Now with USDT\" to open our zero-fee checkout (SellAuth / Crypt.pe). Pick your preferred network (BEP20 or Polygon recommended for tiny fees), send the exact USDT amount, and your download unlocks immediately after confirmation.",
@@ -79,7 +79,7 @@ const I18N = {
     cta_pro: "احصل على باقة Pro — 9$ USDT",
     cta_lite: "تحميل النسخة المجانية ($0)",
     trust_1: "✓ تسليم رقمي فوري",
-    trust_2: "✓ USDT (BEP20 / Polygon / TRC20)",
+    trust_2: "✓ كريبتو (LTC / BTC) · 0% عمولة منصة",
     trust_3: "✓ تحديثات مدى الحياة",
     inside_title: "كل ما ستحصل عليه داخل باقة Pro",
     inside_sub: "مصمم بدون تعقيد أو صفحات فارغة — استورد النظام وابدأ العمل خلال 5 دقائق.",
@@ -112,7 +112,7 @@ const I18N = {
     p_4: "✓ 50 أمر ذكاء اصطناعي مختبر (عربي + إنجليزي)",
     p_5: "✓ سجل دخل الكريبتو + تحديثات مدى الحياة",
     pro_btn: "اشترِ الآن بـ USDT — 9$",
-    pro_note: "يدعم USDT (BEP20 / Polygon / TRC20) · تسليم فوري للملفات",
+    pro_note: "يدعم الكريبتو (LTC / BTC) عبر SellAuth · تسليم فوري للملفات",
     faq_title: "الأسئلة الشائعة",
     q1: "كيف أدفع باستخدام الكريبتو (USDT)؟",
     a1: "اضغط على «اشترِ الآن بـ USDT» لفتح صفحة الدفع بدون رسوم منصة (SellAuth / Crypt.pe). اختر الشبكة (يُنصح بـ BEP20 أو Polygon لرسوم شبه صفرية)، أرسل المبلغ، وسيُفتح لك التحميل فور التأكيد.",
